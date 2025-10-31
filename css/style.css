@@ -1,0 +1,258 @@
+
+* { margin:0; 
+  padding:0;
+   box-sizing:border-box; 
+   font-family:'Poppins', sans-serif;
+  width: 100%;
+  
+  }
+
+
+:root {
+  --pink:#ff4da6;
+  --pink-light:#ff73bf;
+  --black:#0b0b0b;
+  --white:#fff;
+}
+
+nav { 
+  display:flex; 
+  justify-content:space-between; 
+  align-items:center; padding:20px 50px; 
+  background:#fff; 
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+nav .logo {
+   font-weight:700; 
+   font-size:1.5rem;
+  color:var(--pink); 
+  text-decoration:none;
+   }
+nav ul { 
+  list-style:none;
+   display:flex; 
+   gap:25px; 
+}
+nav ul li a { 
+  text-decoration:none;
+   color:var(--black); 
+   font-weight:600; 
+}
+nav ul li a.active, nav ul li a:hover {
+   color:var(--pink); 
+   border-bottom:2px solid #fff ;
+   
+  }
+
+
+.bg-video 
+{ position:absolute; 
+  top:0; left:0; 
+  width:100%; 
+  height:100%; 
+  object-fit:cover; 
+  z-index:-1; 
+  filter:brightness(0.5);
+ }
+header 
+{ position:relative; 
+  /* height:90vh;  */
+  display:flex; 
+  align-items:center; 
+  justify-content:center;
+   text-align:center; color:#fff;
+ }
+
+
+.hero h1 { 
+  font-size:3rem; 
+  margin-bottom:10px; 
+  text-transform:uppercase; }
+.hero p { 
+  font-size:1.2rem; 
+  margin-bottom:20px; 
+}
+.btn {
+   background:var(--pink); 
+   color:#fff; 
+   padding:12px 30px; 
+   border-radius:30px; 
+   font-weight:700; 
+   text-decoration:none; 
+   transition:0.3s; 
+  }
+.btn:hover {
+   background:var(--pink-light);
+   }
+
+.section-intro {
+   padding:60px 50px; 
+   text-align:center; 
+  }
+.product-gallery {
+   display:flex; 
+   justify-content:center; 
+   gap:20px; 
+   flex-wrap:wrap;
+   }
+.product-gallery img {
+   width:250px; 
+   border-radius:12px; 
+   transition:0.3s; 
+  }
+.product-gallery img:hover {
+   transform:scale(1.05);
+   }
+
+
+.shop-gallery-grid {
+   display:grid; 
+   grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); 
+   gap:30px; 
+   padding:50px;
+   }
+.product-card {
+   background:#fff; 
+   padding:15px; 
+   border-radius:12px; 
+   text-align:center; 
+   box-shadow:0 8px 25px rgba(0,0,0,0.1); 
+   transition:0.3s; 
+  }
+.product-card:hover {
+   transform:translateY(-6px); 
+  }
+.product-card img { 
+  width:100%; 
+  height:220px; 
+  object-fit:cover; 
+  border-radius:10px; 
+}
+.product-card h4 { 
+  color:var(--pink); 
+  margin:10px 0 5px; 
+  font-size:1.1rem;
+ }
+.product-card .price { 
+  color:var(--black); 
+  font-weight:700; 
+  font-size:1rem;
+ }
+
+
+.about-hero {
+   text-align:center; 
+   padding:60px 50px;
+   }
+.team { 
+  display:flex; 
+  align-items:center;
+  gap:50px;
+  padding:50px; 
+  flex-wrap:wrap;
+ }
+.team-image {
+   flex:1; 
+  }
+.team-image img { 
+  width:100%;
+  border-radius:10px;
+ }
+.team-text {
+   flex:1; 
+   padding: 20px;
+  }
+
+
+.contact-section {
+   padding:60px 50px; max-width:700px; margin:0 auto; text-align:center; 
+  }
+.contact-form {
+   display:flex; flex-direction:column; gap:15px; margin-top:20px;
+   }
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  max-width: 600px;
+  padding: 10px 15px;
+  border: 2px solid #ffb6c1;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline:none;
+  transition: 0.3s;
+   
+   }
+.contact-form button {
+   background:var(--pink); color:#fff; 
+   padding:12px;
+    border:none;
+    border-radius:25px;
+   cursor:pointer;
+    font-weight:700;
+    transition:0.3s; 
+  }
+.contact-form button:hover {
+   background: #ad1467;
+
+   }
+
+
+footer {
+   text-align:center;
+    padding:25px; 
+    background:#ffb6c1;
+     color:#fff; 
+     margin-top: 50px;
+     border-top: 2px solid #f48fb1;
+  }
+/* header */
+/* Header & Navigation  */ 
+.logo{
+  width: 100%;
+}
+.logo img{
+  width: 15%;
+  height: 80px;
+}
+.logo a {
+  margin-left: 20px;
+}
+.hero button{
+  width: 80px;
+  color: black;
+  background-color:var(--pink);
+  border-radius: 30px;
+
+}
+.hero video{
+  width:100%;
+  height:400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.social-buttons{
+  text-align:center;
+  margin-top: 20px;
+}
+.social-buttons a {
+  display:inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition:0.3s ease;
+}
+.whatsapp-btn:hover{
+  background:#348150;
+}
+.ticktock-btn{
+  background:#010101;
+  color: white;
+}
+.ticktock-btn:hover{
+  background:#ff0050;
+
+}
+
+  
